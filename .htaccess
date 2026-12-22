@@ -26,4 +26,5 @@ RewriteRule ^ - [E=HTTP_SIGNATURE:%{HTTP:Signature}]
 RewriteCond %{REQUEST_FILENAME} -f
 RewriteRule ^ - [L]
 
+RewriteRule ^$ featherwiki.html [L]
 RewriteRule ^ index.php [L]
